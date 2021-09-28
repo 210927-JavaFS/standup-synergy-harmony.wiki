@@ -11,4 +11,5 @@ Discussed Agile and Waterfall SDLC. Took notes on the SCRUM framework for Agile
 Installed Java, Git, Spring Tool Suit, Visual Studio Code,
 
 Rhon Vincent Ramos 
+
 Refamiliarized with SDLC - Waterfall and Agile - and installed Spring Tool Suite and Git. Visual Code Studio and GitHub were both already prepared prior to the day.
