@@ -22,7 +22,7 @@ Bosley, Tim - Familiarized themselves with how to speak during Quality Control, 
 
 Buckner, Michael - Explored Java curriculum with RevaturePro and took notes on Day 2's concepts. Installed GitBash and explore its functions.
 
-Tubig, Ervie - Reinforced Day 2's lecture concepts using RevaturePro. Installed Git and explored its features and applications.
+Tubig, Ervie - Reinforced Day 2's lecture concepts using RevaturePro. Explored GitBash's commands and practiced its version control features with test repositories.
 
 Wood, Phil - Explored Day 2 Java curriculum through RevaturePro, including interface and abstract class concepts.
 
