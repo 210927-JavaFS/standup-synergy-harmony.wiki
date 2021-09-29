@@ -14,7 +14,7 @@ Rhon Vincent Ramos - Refamiliarized with SDLC - Waterfall and Agile - and instal
 
 Tim Bosley - I learned the different SDLC styles like waterfall, Agile, Scrum.
 
-Day 2
+**Day 2:**
 
 Acosta, Alejandro - Reviewed notes about Agile framework, including Kanban and Scrumban. Practiced coding with HelloWorld.java.
 
