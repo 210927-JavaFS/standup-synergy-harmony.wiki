@@ -16,7 +16,7 @@ Tim Bosley - I learned the different SDLC styles like waterfall, Agile, Scrum.
 
 **Day 2:**
 
-Acosta, Alejandro - Reviewed notes about Agile framework, including Kanban and Scrumban. Practiced coding with HelloWorld.java.
+Acosta, Alejandro - Reviewed notes about new Agile frameworks, including Kanban, Scrumban, and eXtreme Programming. Went over what a computer is and the benefits of Java. Practiced coding with HelloWorld on STS and Git.
 
 Bosley, Tim - Familiarized themselves with how to speak during Quality Control, including how to present professionally and what phrases and words to avoid. Figured out how to install and use GitHub.
 
