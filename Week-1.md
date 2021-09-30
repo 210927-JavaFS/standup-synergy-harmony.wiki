@@ -36,7 +36,7 @@ Bosley, Tim - Ran over the notes from Day 2 and explore casting concepts includi
 
 Buckner, Michael - Began documentation for Project 0. Cloned GitHub repository.
 
-Tubig, Ervie - Planned out the project requirements including the steps and implementation of the program. Wrote pseudo-code for a Hearthstone Deck Builder application through Google docs.
+Tubig, Ervie - Planned out the project requirements including all of the user actions necessary for the program. Wrote out the logical flow for each action within the Hearthstone Deck Builder application through Google docs.
 
 Wood, Phil - Began plans for a bank teller application for Project 0. Inquires about uncertain concepts in the Project requirements.
 
