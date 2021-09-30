@@ -20,10 +20,24 @@ Acosta, Alejandro - Reviewed notes about new Agile frameworks, including Kanban,
 
 Bosley, Tim - Familiarized themselves with how to speak during Quality Control, including how to present professionally and what phrases and words to avoid. Figured out how to install and use GitHub.
 
-Buckner, Michael - Explored Java curriculum with RevaturePro and took notes on Day 2's concepts. Installed GitBash and explore its functions.
+Buckner, Michael - Explored Java curriculum with RevaturePro and took notes on Day 1's concepts. Installed GitBash and explore its functions.
 
-Tubig, Ervie - Reinforced Day 2's lecture concepts using RevaturePro. Explored GitBash's commands and practiced its version control features with test repositories.
+Tubig, Ervie - Reinforced Day 1's lecture concepts using RevaturePro. Explored GitBash's commands and practiced its version control features with test repositories.
 
-Wood, Phil - Explored Day 2 Java curriculum through RevaturePro, including interface and abstract class concepts.
+Wood, Phil - Explored Day 1 Java curriculum through RevaturePro, including interface and abstract class concepts.
 
-Ramos, Rhon - Explored Day 2 Java concepts through Eclipse environment. All necessary software was updated to current versions. Practiced writing Java code by writing a randomizer program.
+Ramos, Rhon - Explored Day 1 Java concepts through Eclipse environment. All necessary software was updated to current versions. Practiced writing Java code by writing a randomizer program.
+
+**Day 3:**
+
+Acosta, Alejandro - Went over Day 2 notes and began a Kanban board to plan Project 0.
+
+Bosley, Tim - Ran over the notes from Day 2 and explore casting concepts including upcasting and downcasting. Wrote plans for a bank application for Project 0. 
+
+Buckner, Michael - Began documentation for Project 0. Cloned GitHub repository.
+
+Tubig, Ervie - Planned out the project requirements including the steps and implementation of the program. Wrote pseudo-code for a Hearthstone Deck Builder application through Google docs.
+
+Wood, Phil - Began plans for a bank teller application for Project 0. Inquires about uncertain concepts in the Project requirements.
+
+Ramos, Rhon - Hand wrote basic requirements for Project 0 including user actions and program responses.
