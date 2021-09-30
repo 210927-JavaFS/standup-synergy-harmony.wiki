@@ -30,7 +30,7 @@ Ramos, Rhon - Explored Day 1 Java concepts through Eclipse environment. All nece
 
 **Day 3:**
 
-Acosta, Alejandro - Went over Day 2 notes and began a Kanban board to plan Project 0.
+Acosta, Alejandro - Went over Day 2 notes on Inheritance and Polymorphism and began a Kanban board to plan Project 0.
 
 Bosley, Tim - Ran over the notes from Day 2 and explore casting concepts including upcasting and downcasting. Wrote plans for a bank application for Project 0. 
 
