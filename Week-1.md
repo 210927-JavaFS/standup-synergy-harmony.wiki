@@ -48,7 +48,7 @@ Acosta, Alejandro - Reviewed notes on Flow control, Exceptions, and Abstraction.
 
 Bosley, Tim - I tried to figure out how to fill out timesheets.
 
-Buckner, Michael - 
+Buckner, Michael - Review notes from week 1 day 4. Created Kanban board containing cards and user epics for each of the tasks in project 0. Began writing files in the repository on STS for project 0 for menus classes in the controller layer. 
 
 Tubig, Ervie - Completed the project functional requirements document for Project 0. Started planning out software architecture/technical implementation for program, planning to begin development over the weekend. Also, reviewed topics covered today using notes and Revature Pro.
 
