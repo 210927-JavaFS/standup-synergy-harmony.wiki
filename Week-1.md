@@ -44,7 +44,7 @@ Ramos, Rhon - Hand wrote basic requirements for Project 0 including user actions
 
 **Day 4:**
 
-Acosta, Alejandro - 
+Acosta, Alejandro - Reviewed notes on Flow control, Exceptions, and Abstraction. Planned out what to do for classes of project0. 
 
 Bosley, Tim - I tried to figure out how to fill out timesheets.
 
