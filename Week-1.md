@@ -52,7 +52,7 @@ Buckner, Michael -
 
 Tubig, Ervie - 
 
-Wood, Phil - created a Project 0 outline. Wrote down questions to ask Professor about Exception/Error handling. Reviewed Revature 4: Week 1: Day 4 notes. 
+Wood, Phil - created a Project 0 outline. Wrote down questions to ask Professor about Exception/Error handling. Reviewed Revature 4: Week 1: Day 4: notes. 
 
 Ramos, Rhon - For Project 0: created a two "maps" of the program detailing how the user might explore the program depending on their tier.
 
