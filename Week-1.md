@@ -41,3 +41,17 @@ Tubig, Ervie - Planned out the project requirements including all of the user ac
 Wood, Phil - Began plans for a bank teller application for Project 0. Inquires about uncertain concepts in the Project requirements.
 
 Ramos, Rhon - Hand wrote basic requirements for Project 0 including user actions and program responses.
+
+**Day 4:**
+
+Acosta, Alejandro - 
+
+Bosley, Tim - 
+
+Buckner, Michael - 
+
+Tubig, Ervie - 
+
+Wood, Phil - 
+
+Ramos, Rhon - For Project 0: created a two "maps" of the program detailing how the user might explore the program depending on their tier.
