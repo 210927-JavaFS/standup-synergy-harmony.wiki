@@ -48,7 +48,7 @@ Acosta, Alejandro -
 
 Bosley, Tim - 
 
-Buckner, Michael - 
+Buckner, Michael - Reviewed notes from week 1 day 4. Created Kanban board for Project 0 containing cards and user epics for the tasks planned. Began writing code in STS containing the initial menus and login interface for users in project 0.
 
 Tubig, Ervie - 
 
