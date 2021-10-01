@@ -50,7 +50,7 @@ Bosley, Tim - I tried to figure out how to fill out timesheets.
 
 Buckner, Michael - 
 
-Tubig, Ervie - Tubig, Ervie - Completed the project functional requirements document for Project 0. Started planning out software architecture/technical implementation for program, planning to begin development over the weekend. Also, reviewed topics covered today using notes and Revature Pro.
+Tubig, Ervie - Completed the project functional requirements document for Project 0. Started planning out software architecture/technical implementation for program, planning to begin development over the weekend. Also, reviewed topics covered today using notes and Revature Pro.
 
 Wood, Phil - created a Project 0 outline. Wrote down questions to ask Professor about Exception/Error handling. Reviewed Revature 4: Week 1: Day 4: notes. 
 
