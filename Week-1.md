@@ -46,9 +46,9 @@ Ramos, Rhon - Hand wrote basic requirements for Project 0 including user actions
 
 Acosta, Alejandro - 
 
-Bosley, Tim - 
+Bosley, Tim - I tried to figure out how to fill out timesheets.
 
-Buckner, Michael - Reviewed notes from week 1 day 4. Created Kanban board for Project 0 containing cards and user epics for the tasks planned. Began writing code in STS containing the initial menus and login interface for users in project 0.
+Buckner, Michael - 
 
 Tubig, Ervie - 
 
