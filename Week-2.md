@@ -8,6 +8,6 @@ Buckner, Michael -
 
 Tubig, Ervie - 
 
-Wood, Phil - 
+Wood, Phil - created flash cards to study for assessment. continues to work on project, separated customerAccount into two separate classes: customer and account
 
 Ramos, Rhon - 
