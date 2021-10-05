@@ -62,3 +62,5 @@ Ramos, Rhon - For Project 0: created a two "maps" of the program detailing how t
 Buckner, Michael - Began studying for QC. Began working on controller layer for project by creating classes for each user menu. Divided user levels using packages for each access level. Met in study group on Sunday.
 
 Wood, Phil - reviewed Revature Adventures program to begin writing project0. Began implementing the 3 layer architecture for project0.
+
+Tubig, Ervie - Began mapping out the software architecture of project 0 on paper modelling out the various models, services, and controllers that the program will require. Also reviewed all of the topics regarding collection objects and the singleton/factory design patterns from the notes.
