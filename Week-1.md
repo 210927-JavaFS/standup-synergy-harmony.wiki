@@ -58,3 +58,5 @@ Ramos, Rhon - For Project 0: created a two "maps" of the program detailing how t
 
 
 **Day 5:**
+
+Buckner, Michael - Began studying for QC. Began working on controller layer for project by creating classes for each user menu. Divided user levels using packages for each access level. Met in study group on Sunday.
