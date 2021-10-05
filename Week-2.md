@@ -1,4 +1,4 @@
-Day 1:
+**Day 1:**
 
 Acosta, Alejandro - Reviewed notes on Collections, Singletons, and Factories and Studied for QC and quiz 1. 
 
