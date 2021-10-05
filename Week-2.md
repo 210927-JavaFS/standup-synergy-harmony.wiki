@@ -16,3 +16,10 @@ Ramos, Rhon - Began the pseudo-code for Project 0, including any possible outcom
 
 
 Wood, Phil - created 3 separate controllers, one for each User Type, for project0. created flash cards based on notes from class
+
+
+**Day 3**
+
+**Day 4**
+
+**Day 5**
