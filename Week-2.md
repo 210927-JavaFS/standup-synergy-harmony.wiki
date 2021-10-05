@@ -11,3 +11,8 @@ Tubig, Ervie - Began programming the standard user model, service layer, and log
 Wood, Phil - created flash cards to study for assessment. continues to work on project, separated customerAccount into two separate classes: customer and account
 
 Ramos, Rhon - Began the pseudo-code for Project 0, including any possible outcomes of user actions done in the program. 
+
+**Day 2:**
+
+
+Wood, Phil - created 3 separate controllers, one for each User Type, for project0. created flash cards based on notes from class
