@@ -6,7 +6,7 @@ Bosley, Tim -
 
 Buckner, Michael - Finished controller layer for project including working menu classes for each interaction with user. Added logging feature and logback to project and added JUnit dependencies. Reviewed notes from week 1 and started looking at sql material.
 
-Tubig, Ervie - 
+Tubig, Ervie - Began programming the standard user model, service layer, and login controller classes for project. Also began adding in logback features to the project. Also reviewed notes from week 1 for one-to-ones.
 
 Wood, Phil - created flash cards to study for assessment. continues to work on project, separated customerAccount into two separate classes: customer and account
 
