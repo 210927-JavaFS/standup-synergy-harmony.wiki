@@ -2,7 +2,7 @@
 
 Acosta, Alejandro - Reviewed notes on Collections, Singletons, and Factories and Studied for QC and quiz 1. 
 
-Bosley, Tim - 
+Bosley, Tim - I was interviewed by QC controller.  
 
 Buckner, Michael - Finished controller layer for project including working menu classes for each interaction with user. Added logging feature and logback to project and added JUnit dependencies. Reviewed notes from week 1 and started looking at sql material.
 
