@@ -1,6 +1,6 @@
 Day 1:
 
-Acosta, Alejandro - 
+Acosta, Alejandro - Reviewed notes on Collections, Singletons, and Factories and Studied for QC and quiz 1. 
 
 Bosley, Tim - 
 
