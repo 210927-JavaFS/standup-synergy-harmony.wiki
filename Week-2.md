@@ -19,6 +19,7 @@ Wood, Phil - created 3 separate controllers, one for each User Type, for project
 
 Ramos, Rhon Vincent - Finally began writing the actual coding aspect of the project. Ensured, at the very least, the basic functionality of allowing users to explore a Banking App.
 
+Buckner, Michael - Completed both Hackerrank activities. Reviewed material from Day 1 and created AWS account. Added annotations to override methods in project.
 
 **Day 3:**
 
