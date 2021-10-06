@@ -23,6 +23,8 @@ Buckner, Michael - Completed both Hackerrank activities. Reviewed material from 
 
 **Day 3:**
 
+Wood, Phil - continued to work on the project. Finished implementing Customer Controller. Current issue is working on making sure customer can only view and edit their bank accounts, no one else's. Worked on Library hackerthon challenge and completed it eventually.
+
 **Day 4:**
 
 **Day 5:**
