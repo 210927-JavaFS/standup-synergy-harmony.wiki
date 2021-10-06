@@ -8,7 +8,7 @@ Buckner, Michael - Finished controller layer for project including working menu 
 
 Tubig, Ervie - Began programming the standard user model, service layer, and login controller classes for project. Also began adding in logback features to the project. Also reviewed notes from week 1 for one-to-ones.
 
-Wood, Phil - created flash cards to study for assessment. continues to work on project, separated customerAccount into two separate classes: customer and account
+Wood, Phil - created flash cards to study for assessment. continues to work on project, separated customerAccount into two separate classes: customer and account. continued to work on the project. Finished implementing Customer Controller. Current issue is working on making sure customer can only view and edit their bank accounts, no one else's. Worked on Library hackerthon challenge and completed it eventually.
 
 Ramos, Rhon Vincent - Finalized the pseudo-code for Project 0, including any possible outcomes of user actions done in the program. 
 
@@ -23,7 +23,6 @@ Buckner, Michael - Completed both Hackerrank activities. Reviewed material from 
 
 **Day 3:**
 
-Wood, Phil - continued to work on the project. Finished implementing Customer Controller. Current issue is working on making sure customer can only view and edit their bank accounts, no one else's. Worked on Library hackerthon challenge and completed it eventually.
 
 **Day 4:**
 
