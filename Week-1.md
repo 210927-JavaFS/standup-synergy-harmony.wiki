@@ -64,3 +64,5 @@ Buckner, Michael - Began studying for QC. Began working on controller layer for 
 Wood, Phil - reviewed Revature Adventures program to begin writing project0. Began implementing the 3 layer architecture for project0.
 
 Tubig, Ervie - Began mapping out the software architecture of project 0 on paper modelling out the various models, services, and controllers that the program will require. Also reviewed all of the topics regarding collection objects and the singleton/factory design patterns from the notes.
+
+Ramos, Rhon Vincent - Wrote a rough draft of the pseudo-code and further "mapped out" the order of program actions.
