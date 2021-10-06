@@ -59,6 +59,8 @@ Ramos, Rhon - For Project 0: created a two "maps" of the program detailing how t
 
 **Day 5:**
 
+Acosta, Alejandro - Reviewed notes on Collections, Singletons, and Factories and Studied for QC and quiz 1.
+
 Buckner, Michael - Began studying for QC. Began working on controller layer for project by creating classes for each user menu. Divided user levels using packages for each access level. Met in study group on Sunday.
 
 Wood, Phil - reviewed Revature Adventures program to begin writing project0. Began implementing the 3 layer architecture for project0.
