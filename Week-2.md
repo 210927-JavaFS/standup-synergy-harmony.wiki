@@ -15,7 +15,7 @@ Ramos, Rhon Vincent - Finalized the pseudo-code for Project 0, including any pos
 **Day 2:**
 
 
-Wood, Phil - created 3 separate controllers, one for each User Type, for project0. created flash cards based on notes from class
+Wood, Phil - created 3 separate controllers, one for each User Type, for project0. created flash cards based on notes from class. continued to work on the project. Finished implementing Customer Controller. Current issue is working on making sure customer can only view and edit their bank accounts, no one else's. Worked on Library hackerthon challenge and completed it eventually.
 
 Ramos, Rhon Vincent - Finally began writing the actual coding aspect of the project. Ensured, at the very least, the basic functionality of allowing users to explore a Banking App.
 
