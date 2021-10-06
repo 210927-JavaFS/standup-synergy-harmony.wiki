@@ -1,6 +1,6 @@
 **Day 1:**
 
-Acosta, Alejandro - Reviewed notes on Collections, Singletons, and Factories and Studied for QC and quiz 1. 
+Acosta, Alejandro - Interviewed by QC and prepared for 1 on 1. Reviewed notes. 
 
 Bosley, Tim - I was interviewed by QC controller.  
 
