@@ -24,6 +24,7 @@ Buckner, Michael - Completed both Hackerrank activities. Reviewed material from 
 
 **Day 3:**
 
+Buckner, Michael - Created SQL script to create simple initial database for my project. Began working on service layer with deposit and withdraw methods. Reviewed notes over SQL dialects and languages.
 
 **Day 4:**
 
