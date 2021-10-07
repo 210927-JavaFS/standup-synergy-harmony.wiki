@@ -26,6 +26,7 @@ Buckner, Michael - Completed both Hackerrank activities. Reviewed material from 
 
 Buckner, Michael - Created SQL script to create simple initial database for my project. Began working on service layer with deposit and withdraw methods. Reviewed notes over SQL dialects and languages.
 
+Wood, Phil - continued to work on project, separated main menu logic from driver and put it into it's own class. Hoping today we cover how to implement database connections in java program so I can finish the dao layer. Also, wrote flashcards for all the terms we reviewed in class. 
 **Day 4:**
 
 **Day 5:**
