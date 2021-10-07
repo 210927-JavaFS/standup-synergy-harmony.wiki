@@ -24,6 +24,7 @@ Buckner, Michael - Completed both Hackerrank activities. Reviewed material from 
 
 **Day 3:**
 Tim Bosley - I listened to SQL talk by Tim Gatte and I realized that I am only 50% through with my project.  Still need to write SQL methods.
+
 Buckner, Michael - Created SQL script to create simple initial database for my project. Began working on service layer with deposit and withdraw methods. Reviewed notes over SQL dialects and languages.
 
 **Day 4:**
