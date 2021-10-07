@@ -22,6 +22,8 @@ Ramos, Rhon Vincent - Finally began writing the actual coding aspect of the proj
 
 Buckner, Michael - Completed both Hackerrank activities. Reviewed material from Day 1 and created AWS account. Added annotations to override methods in project.
 
+Tubig, Ervie - Started working on deck building features for users to be able to create decks and populate them with cards from their inventory. Also, created the DAO logic for loading the card database from a local text file (will replace with SQL database once learned).
+
 **Day 3:**
 
 Acosta, Alejandro - Went over notes on SQL and practiced using it to create tables for project0. 
@@ -29,6 +31,8 @@ Acosta, Alejandro - Went over notes on SQL and practiced using it to create tabl
 Tim Bosley - I listened to SQL talk by Tim Gatte and I realized that I am only 50% through with my project.  Still need to write SQL methods.
 
 Buckner, Michael - Created SQL script to create simple initial database for my project. Began working on service layer with deposit and withdraw methods. Reviewed notes over SQL dialects and languages.
+
+Tubig, Ervie - Created an SQL script to begin populating my actual card database. Also reviewed the SQL topics covered today using RevaturePro and the flashcards I had made for the day.
 
 **Day 4:**
 
