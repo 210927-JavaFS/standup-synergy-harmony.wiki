@@ -42,4 +42,6 @@ Tubig, Ervie - Refactored some of the standard user services regarding card and 
 
 Michael, Buckner - Added additional entries to my database and made sure the sql script for creating my database was working. Reviewed information from week 2 day 4 over sql.
 
+Wood, Phil - Set up everything for logging. Connected daos with services and now have persistent info b/c dao writes to a txt file locally. Wrote flash cards for class notes
+
 **Day 5:**
