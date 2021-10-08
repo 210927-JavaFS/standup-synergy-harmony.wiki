@@ -40,4 +40,6 @@ Ramos, Rhon Vincent - Wrote the basic functions of the "Withdraw/Deposit" portio
 
 Tubig, Ervie - Refactored some of the standard user services regarding card and deck manipulation and moved them out to their own service objects. Continued working on populating card database. Reviewed SQL notes and commands that were learned today and played around with them in DBeaver.
 
+Michael, Buckner - Added additional entries to my database and made sure the sql script for creating my database was working. Reviewed information from week 2 day 4 over sql.
+
 **Day 5:**
