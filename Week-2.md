@@ -37,6 +37,7 @@ Tubig, Ervie - Created an SQL script to begin populating my actual card database
 Ramos, Rhon Vincent - Wrote the basic functions of the "Withdraw/Deposit" portion of Bank app program. This will be used as the framework for the remaining services provided in the app. 
 
 **Day 4:**
+Tim Bosley - I practiced SQL commands in Dbeaver
 
 Acosta, Alejandro - Went over SQL command notes and normalization. Set up a database with a table to manipulate and practice on DBeaver. 
 
