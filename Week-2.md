@@ -50,7 +50,7 @@ Wood, Phil - Set up everything for logging. Connected daos with services and now
 
 **Day 5:**
 
-Acosta, Alejandro - Worked on DAO layer and studeied for test and 1 on 1. 
+Acosta, Alejandro - Worked on DAO layer and studied notes for test and 1-on-1. 
 
 Buckner,Michael - Completed dao for project0, implemented Junit testing and logging functionality. Studied for assessment and practice interview over SQL. Began bugfixing and looking back through project to make sure everything is fully functional.
 
