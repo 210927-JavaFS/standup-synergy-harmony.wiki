@@ -44,8 +44,10 @@ Acosta, Alejandro - Went over SQL command notes and normalization. Set up a data
 
 Tubig, Ervie - Refactored some of the standard user services regarding card and deck manipulation and moved them out to their own service objects. Continued working on populating card database. Reviewed SQL notes and commands that were learned today and played around with them in DBeaver.
 
-Michael, Buckner - Added additional entries to my database and made sure the sql script for creating my database was working. Reviewed information from week 2 day 4 over sql.
+Buckner,Michael - Added additional entries to my database and made sure the sql script for creating my database was working. Reviewed information from week 2 day 4 over sql.
 
 Wood, Phil - Set up everything for logging. Connected daos with services and now have persistent info b/c dao writes to a txt file locally. Wrote flash cards for class notes
 
 **Day 5:**
+
+Buckner,Michael - Completed dao for project0, implemented Junit testing and logging functionality.
