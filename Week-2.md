@@ -50,4 +50,4 @@ Wood, Phil - Set up everything for logging. Connected daos with services and now
 
 **Day 5:**
 
-Buckner,Michael - Completed dao for project0, implemented Junit testing and logging functionality.
+Buckner,Michael - Completed dao for project0, implemented Junit testing and logging functionality. Studied for assessment and practice interview over SQL. Began bugfixing and looking back through project to make sure everything is fully functional.
