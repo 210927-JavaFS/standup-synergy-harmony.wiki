@@ -56,3 +56,5 @@ Buckner,Michael - Completed dao for project0, implemented Junit testing and logg
 
 Wood, Phil - refactored project to use data from database instead of arrays. Completed the DAO layer and studied for one on ones
 
+Ramos, Rhon Vincent - On the final steps of Project 0. Need to write the actual JDBC code, including the code that handles withdrawal/depositing of funds, employee tools to validate customers, and admin tools to manipulate the bank database.
+
