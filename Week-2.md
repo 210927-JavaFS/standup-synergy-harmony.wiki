@@ -58,3 +58,4 @@ Wood, Phil - refactored project to use data from database instead of arrays. Com
 
 Ramos, Rhon Vincent - On the final steps of Project 0. Need to write the actual JDBC code, including the code that handles withdrawal/depositing of funds, employee tools to validate customers, and admin tools to manipulate the bank database.
 
+Tubig, Ervie - Completed most standard user functionality for deck building and properly integrated JDBC database interaction with DAO objects for persistent account information. Studied for one-to-one's by using RevaturePro, flashcards, and study group.
