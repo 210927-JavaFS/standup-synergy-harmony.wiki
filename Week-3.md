@@ -5,3 +5,5 @@ Acosta, Alejandro - Completed hackerrank chalenges, the quiz, and one on one. Wo
 Wood, Phil - completed hackerrank challenges, quiz, and one on ones. Added a addRecord() method to both AccountDAO and CustomerDAO. Began working on encrypting the password
 
 Buckner, Michael - Completed Project 0 and created powerpoint presentation to go along with presentation as well as adding joint account functionality to the project. Completed Hackerrank problems and looked at material for week 3.
+
+Tubig, Ervie - Integrated password encryption for user passwords uploaded to database. Started work on moderator/admin functionality for application.
