@@ -11,3 +11,7 @@ Tubig, Ervie - Integrated password encryption for user passwords uploaded to dat
 Ramos, Rhon Vincent - Wrote the functionality for the "Admin" portion of the Bank Application for Project 0. Continuously ran tests for the program to ensure accomplishment of its use.
 
 Tim Bosley - I worked on my project and did hackerrank problems.  I think I got far on them.
+
+**Day 2:**
+
+Wood, Phil - continued working on the project. Continued work on logIn() and createProfile() all user input is transformed into lowercase now. user can retry logging in any number of times by typing "yes" after the prompt to retry. customer id is cut to 5 chars to make it easier for user to type in
