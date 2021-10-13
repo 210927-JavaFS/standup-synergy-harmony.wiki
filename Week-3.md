@@ -15,3 +15,5 @@ Tim Bosley - I worked on my project and did hackerrank problems.  I think I got 
 **Day 2:**
 
 Wood, Phil - continued working on the project. Continued work on logIn() and createProfile() all user input is transformed into lowercase now. user can retry logging in any number of times by typing "yes" after the prompt to retry. customer id is cut to 5 chars to make it easier for user to type in
+
+Buckner, Michael - Project is complete, looked over notes from CSS, Javascript and HTML. Used my banking app to create an account and practice taking all the actions on it.
