@@ -9,3 +9,5 @@ Buckner, Michael - Completed Project 0 and created powerpoint presentation to go
 Tubig, Ervie - Integrated password encryption for user passwords uploaded to database. Started work on moderator/admin functionality for application.
 
 Ramos, Rhon Vincent - Wrote the functionality for the "Admin" portion of the Bank Application for Project 0. Continuously ran tests for the program to ensure accomplishment of its use.
+
+Tim Bosley - I worked on my project and did hackerrank problems.  I think I got far on them.
