@@ -7,3 +7,5 @@ Wood, Phil - completed hackerrank challenges, quiz, and one on ones. Added a add
 Buckner, Michael - Completed Project 0 and created powerpoint presentation to go along with presentation as well as adding joint account functionality to the project. Completed Hackerrank problems and looked at material for week 3.
 
 Tubig, Ervie - Integrated password encryption for user passwords uploaded to database. Started work on moderator/admin functionality for application.
+
+Ramos, Rhon Vincent - Wrote the functionality for the "Admin" portion of the Bank Application for Project 0. Continuously ran tests for the program to ensure accomplishment of its use.
