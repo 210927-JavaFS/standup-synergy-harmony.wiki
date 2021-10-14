@@ -19,3 +19,9 @@ Wood, Phil - continued working on the project. Continued work on logIn() and cre
 Buckner, Michael - Project is complete, looked over notes from CSS, Javascript and HTML. Used my banking app to create an account and practice taking all the actions on it.
 
 Tim Bosley - I learned why git and github are important because Tim Gatte was able to help me restore important parts of my project.
+
+Tubig, Ervie - Went back to standard user features since they make up the bulk of the application design. Refactored search to include basic tokenization and allowed users to remove cards in their inventory. Didn't do much else besides that due to meta data issues working with STS so just studied topics covered in class today.
+
+**Day 3:**
+
+Tubig, Ervie - Completed all of the moderator/admin features of being able to search up, delete and create other accounts and distinguish between user accounts when logging in. Application functionality is now complete and ready for testing. Also, populated the entire card database with all of the classic Hearthstone cards.
