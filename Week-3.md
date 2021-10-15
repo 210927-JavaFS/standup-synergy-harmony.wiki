@@ -30,6 +30,8 @@ Tim Bosley - I got my jdbc to work because Tim helped me with STS IDE.   I was t
 
 Wood, Phil - continued work on project: added encryption, updated logIn() and createProfile(), restricted customer to only viewing their accounts in the customer controller, updated Teller/Manager controls to activate accounts, and added a method to delete all customer's accounts before customer is deleted.
 
+Buckner, Michael - Reviewed class notes from previous days. Checked over project to ensure everything was working properly. Made a few small adjustments to menu visuals.
+
 **Day 4**
 
 Wood, Phil - continued to work on project: implemented first test in AccountServiceTests. Fixed app so that floats are stored in the database (was storing ints for balance which isn't the best way to represent money). Wrote a project description MD file to give the user a better understanding of the pros/cons of my implementation of the bank project
