@@ -36,7 +36,7 @@ Buckner, Michael - Reviewed class notes from previous days. Checked over project
 
 Wood, Phil - continued to work on project: implemented first test in AccountServiceTests. Fixed app so that floats are stored in the database (was storing ints for balance which isn't the best way to represent money). Wrote a project description MD file to give the user a better understanding of the pros/cons of my implementation of the bank project
 
-
+Buckner, Michael - Fixed bug in unique user registration where user could register for two identical accounts. Reviewed class notes from day 3 and practiced project presentation.
 
 
 
