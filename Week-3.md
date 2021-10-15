@@ -28,7 +28,22 @@ Tubig, Ervie - Completed all of the moderator/admin features of being able to se
 
 Tim Bosley - I got my jdbc to work because Tim helped me with STS IDE.   I was then able to move forward.
 
-Wood, Phil - continued work on project. added encryption, updated logIn() and createProfile(), restricted customer to only viewing their accounts in the customer controller, updated Teller/Manager controls to activate accounts, and added a method to delete all customer's accounts before customer is deleted.
+Wood, Phil - continued work on project: added encryption, updated logIn() and createProfile(), restricted customer to only viewing their accounts in the customer controller, updated Teller/Manager controls to activate accounts, and added a method to delete all customer's accounts before customer is deleted.
 
 **Day 4**
 
+Wood, Phil - continued to work on project: implemented first test in AccountServiceTests. Fixed app so that floats are stored in the database (was storing ints for balance which isn't the best way to represent money). Wrote a project description MD file to give the user a better understanding of the pros/cons of my implementation of the bank project
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Day 5** 
