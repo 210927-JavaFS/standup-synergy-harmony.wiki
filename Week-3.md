@@ -38,7 +38,7 @@ Wood, Phil - continued to work on project: implemented first test in AccountServ
 
 Buckner, Michael - Fixed bug in unique user registration where user could register for two identical accounts. Reviewed class notes from day 3 and practiced project presentation.
 
-
+Tubig, Ervie - Completed the last iteration of development for project 0: implemented JUnit tests which test 28 of the 35 service functions in my program (81% coverage) as well as warning, info, and error logs throughout my program. Ended with general debugging and polish of the program and practicing my presentation!
 
 
 
