@@ -25,3 +25,5 @@ Tubig, Ervie - Went back to standard user features since they make up the bulk o
 **Day 3:**
 
 Tubig, Ervie - Completed all of the moderator/admin features of being able to search up, delete and create other accounts and distinguish between user accounts when logging in. Application functionality is now complete and ready for testing. Also, populated the entire card database with all of the classic Hearthstone cards.
+
+Tim Bosley - I got my jdbc to work because Tim helped me with STS IDE.   I was then able to move forward.
