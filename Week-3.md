@@ -43,9 +43,6 @@ Tubig, Ervie - Completed the last iteration of development for project 0: implem
 Tim Bosley - Focused on project0
 
 
+**Day 5**
 
-
-
-
-
-**Day 5** 
+Tim Bosley - presentation for project0 
