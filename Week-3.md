@@ -46,3 +46,5 @@ Tim Bosley - Focused on project0
 **Day 5**
 
 Tim Bosley - presentation for project0 
+
+Wood, Phil - added input validation for the project. Added audit class and implemented it's functionality through all 3 layers of the architecture. Updated my SQL script to include in the project
