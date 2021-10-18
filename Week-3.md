@@ -48,3 +48,5 @@ Tim Bosley - Focused on project0
 Tim Bosley - presentation for project0 
 
 Wood, Phil - added input validation for the project. Added audit class and implemented it's functionality through all 3 layers of the architecture. Updated my SQL script to include in the project
+
+Buckner, Michael - Presented project 0 and reviewed notes from week 3
