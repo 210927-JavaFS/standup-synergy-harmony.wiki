@@ -22,6 +22,8 @@ Tim Bosley - I learned why git and github are important because Tim Gatte was ab
 
 Tubig, Ervie - Went back to standard user features since they make up the bulk of the application design. Refactored search to include basic tokenization and allowed users to remove cards in their inventory. Didn't do much else besides that due to meta data issues working with STS so just studied topics covered in class today.
 
+Ramos, Rhon Vincent - wrote comments to describe how each portion of the Project 0 program works. Began the debugging phase.
+
 **Day 3:**
 
 Tubig, Ervie - Completed all of the moderator/admin features of being able to search up, delete and create other accounts and distinguish between user accounts when logging in. Application functionality is now complete and ready for testing. Also, populated the entire card database with all of the classic Hearthstone cards.
@@ -31,6 +33,8 @@ Tim Bosley - I got my jdbc to work because Tim helped me with STS IDE.   I was t
 Wood, Phil - continued work on project: added encryption, updated logIn() and createProfile(), restricted customer to only viewing their accounts in the customer controller, updated Teller/Manager controls to activate accounts, and added a method to delete all customer's accounts before customer is deleted.
 
 Buckner, Michael - Reviewed class notes from previous days. Checked over project to ensure everything was working properly. Made a few small adjustments to menu visuals.
+
+Ramos, Rhon Vincent - debugging phase continued. 
 
 **Day 4**
 
@@ -42,6 +46,8 @@ Tubig, Ervie - Completed the last iteration of development for project 0: implem
 
 Tim Bosley - Focused on project0
 
+Ramos, Rhon Vincent - Finalized the Project 0 program and pushed the final product into Github. Began practicing the presentation and demo for the Project.
+
 
 **Day 5**
 
@@ -52,3 +58,5 @@ Tim Bosley - presentation for project0
 Wood, Phil - added input validation for the project. Added audit class and implemented it's functionality through all 3 layers of the architecture. Updated my SQL script to include in the project
 
 Buckner, Michael - Presented project 0 and reviewed notes from week 3
+
+Ramos, Rhon Vincent - Presented Project 0. Studied this week's training notes for the next 1-on-1 and Assessment.
