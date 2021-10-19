@@ -4,6 +4,7 @@ Tim Bosley - I did hackerrank problems to work on my coding powers.
 
 Buckner, Michael - Created database for project 1 in DBeaver. Created menus in html/javascript for all the functionalities for employees and managers. Created pom.xml for project and model for ers_user. Studied notes for quiz/ one-on-one.
 
+Wood, Phil - did a couple HackerRank problems after not doing well on Coding Challenge. I plan to do at least one HackerRank a day independent of the ones assigned. Began project 1 and implemented the 3 layer architecture. Plan to review with team the entity relationship diagram provided to us to make sure I understand it. 
 
 
 
