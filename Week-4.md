@@ -12,6 +12,8 @@ Wood, Phil - did a couple HackerRank problems after not doing well on Coding Cha
 
 **Day 2**
 
+Buckner, Michael - Created tables in my database using hibernate for users and reimbursements. Created methods in the dao layer for users and reimbursements which allow the creation of users and reimbursements. Reviewed notes from day 2 over hibernate and orm.
+
 **Day 3**
 
 **Day 4**
