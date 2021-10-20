@@ -14,6 +14,10 @@ Wood, Phil - did a couple HackerRank problems after not doing well on Coding Cha
 
 Buckner, Michael - Created tables in my database using hibernate for users and reimbursements. Created methods in the dao layer for users and reimbursements which allow the creation of users and reimbursements. Reviewed notes from day 2 over hibernate and orm.
 
+
+Wood, Phil - used hibernate annotations to map my POJOs to the database as tables or entities with the PK, FK, and other constraints. Would like to create enums for userRole, reimbType, and reimbStatus instead of making them POJOs like I'm currently doing. 
+
+
 **Day 3**
 
 **Day 4**
