@@ -28,6 +28,8 @@ Bosley, Tim - I thought out how my project 1 was going to be and realized I need
 
 **Day 4**
 
+Bosley, Tim - 
+
 **Day 5**
 
 
