@@ -26,6 +26,8 @@ Ramos, Rhon Vincent - Studied the Demos repository for how to actually begin the
 
 Bosley, Tim - I thought out how my project 1 was going to be and realized I need to learn more on how hibernate works before I start programming.
 
+Wood, Phil - updated the structure of my project to be a full stack app based yesterday's video 
+
 **Day 4**
 
 Bosley, Tim - 
