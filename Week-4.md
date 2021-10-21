@@ -8,7 +8,7 @@ Buckner, Michael - Created database for project 1 in DBeaver. Created menus in h
 
 Wood, Phil - did a couple HackerRank problems after not doing well on Coding Challenge. I plan to do at least one HackerRank a day independent of the ones assigned. Began project 1 and implemented the 3 layer architecture. Plan to review with team the entity relationship diagram provided to us to make sure I understand it. 
 
-
+Ramos, Rhon Vincent - Planned out possible classes to use as well as notes on how a user might "travel" the program in the Project. Ensured that every single use case is included inside the pseudocode.
 
 **Day 2**
 
@@ -17,8 +17,12 @@ Buckner, Michael - Created tables in my database using hibernate for users and r
 
 Wood, Phil - used hibernate annotations to map my POJOs to the database as tables or entities with the PK, FK, and other constraints. Would like to create enums for userRole, reimbType, and reimbStatus instead of making them POJOs like I'm currently doing. 
 
+Ramos, Rhon Vincent - Drew a visual mockup of a possible final product for the Project. This can be used for the HTML portion of the Project. 
+
 
 **Day 3**
+
+Ramos, Rhon Vincent - Studied the Demos repository for how to actually begin the coding of the Project.
 
 **Day 4**
 
