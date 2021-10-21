@@ -24,6 +24,8 @@ Ramos, Rhon Vincent - Drew a visual mockup of a possible final product for the P
 
 Ramos, Rhon Vincent - Studied the Demos repository for how to actually begin the coding of the Project.
 
+Bosley, Tim - I thought out how my project 1 was going to be and realized I need to learn more on how hibernate works before I start programming.
+
 **Day 4**
 
 **Day 5**
