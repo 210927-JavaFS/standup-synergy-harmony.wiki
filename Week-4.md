@@ -12,6 +12,8 @@ Ramos, Rhon Vincent - Planned out possible classes to use as well as notes on ho
 
 **Day 2**
 
+Acosta, Alejandro - Went over notes and demo from yesterday. 
+
 Buckner, Michael - Created tables in my database using hibernate for users and reimbursements. Created methods in the dao layer for users and reimbursements which allow the creation of users and reimbursements. Reviewed notes from day 2 over hibernate and orm.
 
 
@@ -21,6 +23,8 @@ Ramos, Rhon Vincent - Drew a visual mockup of a possible final product for the P
 
 
 **Day 3**
+
+Acosta, Alejandro - Went over the notes and went through the full stack demo to figure out how to start and organize my project1. 
 
 Ramos, Rhon Vincent - Studied the Demos repository for how to actually begin the coding of the Project.
 
