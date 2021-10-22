@@ -36,7 +36,7 @@ Wood, Phil - updated the structure of my project to be a full stack app based ye
 
 Bosley, Tim - 
 
-Wood, Phil - downloaded demo from class. Made sure I could write to the website and have it save in the database. Also, made sure I could get the JSON objects from Postman and made sure I could post objects to Postman. Downloaded Docker to desktop.
+Wood, Phil - downloaded demo from class. Made sure I could write to the website and have it save in the database. Also, made sure I could get the JSON objects via Postman and post objects via Postman. Downloaded Docker to desktop.
 
 **Day 5**
 
