@@ -38,6 +38,8 @@ Bosley, Tim -
 
 Wood, Phil - downloaded demo from class. Made sure I could write to the website and have it save in the database. Also, made sure I could get the JSON objects via Postman and post objects via Postman. Downloaded Docker to desktop.
 
+Buckner, Michael - Complete methods for controller layers and services. Was able to send get and post requests to postman for my objects. Created login form with html which is able to verify login requests. Studied notes from day 4
+
 **Day 5**
 
 
