@@ -47,3 +47,5 @@ Buckner, Michael - Complete methods for controller layers and services. Was able
 Acosta, Alejandro - Got Docker Desktop working and set up a pipeline. Studied notes with the group for assessments on Monday. 
 
 Buckner, Michael - Completed methods on the front end layer for manager level. Manager's can log in and view, edit and filter reimbursements. Met on Sunday to study notes for QC.
+
+Wood, Phil - got Docker working. Got Jenkins working as well on the Ec2 with no errors. Worked on proj1 by working on HelloFullStack app in Demos. Added a Test class to test the service layer. Studied for QC
