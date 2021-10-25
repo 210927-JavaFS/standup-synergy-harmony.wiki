@@ -44,4 +44,4 @@ Buckner, Michael - Complete methods for controller layers and services. Was able
 
 **Day 5**
 
-
+Acosta, Alejandro - Got Docker Desktop working and set up a pipeline. Studied notes with the group for assessments on Monday. 
