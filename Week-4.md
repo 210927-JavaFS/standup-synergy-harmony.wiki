@@ -44,6 +44,8 @@ Buckner, Michael - Complete methods for controller layers and services. Was able
 
 **Day 5**
 
+Bosley, Tim - I started project and realized that I need to implement Hibernate instead of directly creating SQL statements
+
 Acosta, Alejandro - Got Docker Desktop working and set up a pipeline. Studied notes with the group for assessments on Monday. 
 
 Buckner, Michael - Completed methods on the front end layer for manager level. Manager's can log in and view, edit and filter reimbursements. Met on Sunday to study notes for QC.
