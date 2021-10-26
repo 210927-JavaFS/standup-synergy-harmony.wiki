@@ -60,3 +60,5 @@ Wood, Phil - added input validation for the project. Added audit class and imple
 Buckner, Michael - Presented project 0 and reviewed notes from week 3
 
 Ramos, Rhon Vincent - Presented Project 0. Studied this week's training notes for the next 1-on-1 and Assessment.
+
+Tubig, Ervie - Studied this week's training notes for the upcoming 1-on-1 assessment.
