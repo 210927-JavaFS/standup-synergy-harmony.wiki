@@ -8,6 +8,8 @@ Wood, Phil - began writing tests for the Service Layer for project 1. Studied fo
 
 **Day 2**
 
+Bosley, Tim - Got Fired!
+
 **Day 3**
 
 **Day 4**
