@@ -12,6 +12,8 @@ Wood, Phil - began writing tests for the Service Layer for project 1. Studied fo
 
 Bosley, Tim - Got Fired!
 
+Wood, Phil - finished writing tests for service layer. was having trouble connecting to DB but rewrote config file and now my invoice table is being saved. However users table isn't being saved and I'm getting weird sql errors when connecting to db. Decided to save current project in a new branch and reset main branch to init. Gonna build again using Spring Tool Suite cause I was building using VS code and VS seems to not automate all the dependencies and what not like Spring does when building.   
+
 **Day 3**
 
 **Day 4**
