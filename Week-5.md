@@ -1,5 +1,7 @@
 **Day 1**
 
+Acosta, Alejandro - Took quiz, did 1 on 1, and QC. Planned structure for project1 based on fullstack demo. 
+
 Bosley, Tim - I tried to work maven from the command prompt only (without GUI) and that turned into a 6 hour ordeal.
 
 Tubig, Ervie - Implemented full-stack functionality of viewing past requests and creating new requests for standard employee use-case for ERS system. Still needs to be tested and completely input validated. Made a navigation bar CSS style and other element styles to be used through out the entire application.
