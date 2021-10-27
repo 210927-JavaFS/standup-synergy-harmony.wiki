@@ -16,6 +16,8 @@ Wood, Phil - finished writing tests for service layer. was having trouble connec
 
 Buckner, Michael - finished functionality for all layers of project. Beginning to work on css and appearance for project. Beginning to write unit tests as well. Studied notes over Angular.
 
+Tubig, Ervie - Began work on manager front-end functionality. Manager home page displays all requests in the database (will change this to only display pending requests) which can be clicked on and will redirect to a page that will give the manager the functionality of either accepting or denying the request. Also explored user authorization for server-side HTTP handlers, ended up using session attributes to control access to particular handlers. 
+
 **Day 3**
 
 
