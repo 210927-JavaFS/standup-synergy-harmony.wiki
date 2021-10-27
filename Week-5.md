@@ -16,6 +16,8 @@ Wood, Phil - finished writing tests for service layer. was having trouble connec
 
 **Day 3**
 
+Buckner, Michael - finished functionality for all layers of project. Beginning to work on css and appearance for project. Beginning to write unit tests as well. Studied notes over Angular.
+
 **Day 4**
 
 **Day 5**
