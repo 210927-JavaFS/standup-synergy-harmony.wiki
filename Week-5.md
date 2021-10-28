@@ -22,7 +22,7 @@ Tubig, Ervie - Began work on manager front-end functionality. Manager home page 
 
 Buckner, Michael - Worked on css for project and studied notes over Angular. Working on unit testing on project and planning to host app on EC2 and to try to figure out use s3 bucket for static pages.
 
-
+Wood, Phil - ran into issues logging in and adding invoices to website. decided to run Tim's fullstack app to understand how everything works better. Experimented with postman and successfully posted login creds and a new home. 
 **Day 4**
 
 **Day 5**
