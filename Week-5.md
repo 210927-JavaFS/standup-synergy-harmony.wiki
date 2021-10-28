@@ -20,6 +20,7 @@ Tubig, Ervie - Began work on manager front-end functionality. Manager home page 
 
 **Day 3**
 
+Buckner, Michael - Worked on css for project and studied notes over Angular. Working on unit testing on project and planning to host app on EC2 and to try to figure out use s3 bucket for static pages.
 
 
 **Day 4**
