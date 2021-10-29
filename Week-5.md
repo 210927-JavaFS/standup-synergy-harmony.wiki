@@ -28,4 +28,6 @@ Tubig, Ervie - Completed manager user functionality. Manager home page now only 
 
 **Day 4**
 
+Wood, Phil - completed the html/css for project1. The user interface should be complete. Now just have to tie in back end java with front end javascript
+
 **Day 5**
