@@ -30,4 +30,7 @@ Tubig, Ervie - Completed manager user functionality. Manager home page now only 
 
 Wood, Phil - completed the html/css for project1. The user interface should be complete. Now just have to tie in back end java with front end javascript
 
+Buckner, Michael - Finished css portion of project. Started user testing for the front end of the project and unit testing. Studied notes over Angular.
+
+
 **Day 5**
