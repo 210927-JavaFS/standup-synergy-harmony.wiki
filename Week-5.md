@@ -8,6 +8,8 @@ Tubig, Ervie - Implemented full-stack functionality of viewing past requests and
 
 Wood, Phil - began writing tests for the Service Layer for project 1. Studied for QC and the Quiz.
 
+Ramos, Rhon Vincent - Wrote the models for project 1.
+
 **Day 2**
 
 Bosley, Tim - Got Fired!
@@ -25,6 +27,8 @@ Buckner, Michael - Worked on css for project and studied notes over Angular. Wor
 Wood, Phil - ran into issues logging in and adding invoices to website. decided to run Tim's fullstack app to understand how everything works better. Experimented with postman and successfully posted login creds and a new home. 
 
 Tubig, Ervie - Completed manager user functionality. Manager home page now only displays a table of pending requests which they can hover over each row and click to navigate to an approval form page for that request. Manager also has access to view all non-pending requests which can be filtered by via select bar. All of the functionality for project 1 is now complete. Will now start working on unit testing of service layer and general code clean-up/testing.
+
+Ramos, Rhon Vincent - Wrote the various controllers for project 1 as well as begin the front-end portion.
 
 **Day 4**
 
