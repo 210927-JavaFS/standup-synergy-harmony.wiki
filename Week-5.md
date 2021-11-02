@@ -36,6 +36,8 @@ Wood, Phil - completed the html/css for project1. The user interface should be c
 
 Buckner, Michael - Finished css portion of project. Started user testing for the front end of the project and unit testing. Studied notes over Angular.
 
+Tubig, Ervie - Completed unit testing of service layer for the project (~90% test coverage using ECLEmma). Planning on doing general user testing and to clean up any bugs that arise from there.
+
 
 **Day 5**
 
