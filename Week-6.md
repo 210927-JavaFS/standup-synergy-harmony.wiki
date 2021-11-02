@@ -4,6 +4,8 @@ Buckner, Michael - Attempted to get S3 bucket to work with ec2 server. Able to l
 
 Wood, Phil - added addTicket() functionality. Made it so "view all tickets" button denies access to non managers and gives them an error message. Made it so new tickets that are created display the authors name. Just have to add functionality to change status of tickets
 
+Tubig, Ervie - Had set up the EC2 instance and hosted the static web pages on S3. In the process of attempting to have S3 bucket properly connect with the application hosted on the EC2 server but experiencing a bug in which the session no longer persists after being first established. 
+
 **Day 2**
 
 
