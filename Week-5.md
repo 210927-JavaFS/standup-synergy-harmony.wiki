@@ -38,3 +38,5 @@ Buckner, Michael - Finished css portion of project. Started user testing for the
 
 
 **Day 5**
+
+Buckner, Michael - Worked on getting Ec2 instance working. Able to access my pages from an ec2 instance server. Finished up kanban board and studied notes over Angular.
