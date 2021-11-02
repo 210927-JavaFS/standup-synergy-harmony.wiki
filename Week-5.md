@@ -44,3 +44,5 @@ Tubig, Ervie - Completed unit testing of service layer for the project (~90% tes
 Buckner, Michael - Worked on getting Ec2 instance working. Able to access my pages from an ec2 instance server. Finished up kanban board and studied notes over Angular.
 
 Wood, Phil - created html/css/ and some of the js for the project. Passed all my service layer tests. Got table to connect with data from database. Finished filtering the table by status. Having trouble accessing select check box elements in table. 
+
+Tubig, Ervie - Conducted some debugging of the bugs found through user testing. Made sure that additional program information was tracked in logging and tried to get S3 and the EC2 instance running but resigned to just preparing for the QC with studying the Angular notes. Also wrapped up my Kanban board for project 1.
