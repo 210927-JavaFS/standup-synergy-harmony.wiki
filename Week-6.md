@@ -8,7 +8,7 @@ Tubig, Ervie - Had set up the EC2 instance and hosted the static web pages on S3
 
 **Day 2**
 
-
+Wood, Phil - updated project functionality to change status of tickets from pending to approve or deny. unfortunately, functionality is limited to selecting one ticket at a time. 
 
 
 **Day 3**
