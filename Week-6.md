@@ -1,5 +1,7 @@
 **Day 1**
 
+Acosta, Alejandro - Worked on project and studied for assessments. Got the backend mostly working. This includes getting, adding, and filtering reimbursements. 
+
 Buckner, Michael - Attempted to get S3 bucket to work with ec2 server. Able to log in but cookies are not being persisted. Studied notes over Angular.
 
 Wood, Phil - added addTicket() functionality. Made it so "view all tickets" button denies access to non managers and gives them an error message. Made it so new tickets that are created display the authors name. Just have to add functionality to change status of tickets
@@ -7,6 +9,8 @@ Wood, Phil - added addTicket() functionality. Made it so "view all tickets" butt
 Tubig, Ervie - Had set up the EC2 instance and hosted the static web pages on S3. In the process of attempting to have S3 bucket properly connect with the application hosted on the EC2 server but experiencing a bug in which the session no longer persists after being first established. 
 
 **Day 2**
+
+Acosta, Alejandro - Worked on project and reviewed extra demos. Back end is now working and have started trying to get everything working on postman. 
 
 Wood, Phil - updated project functionality to change status of tickets from pending to approve or deny. unfortunately, functionality is limited to selecting one ticket at a time. 
 
