@@ -25,6 +25,8 @@ Wood, Phil - studied the Angular notes
 
 Buckner, Michael - Studied notes over Spring and Angular.
 
+Tubig, Ervie - Reviewed this week's notes of Spring concepts and features.
+
 
 **Day 4**
 
