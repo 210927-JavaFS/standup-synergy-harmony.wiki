@@ -16,6 +16,8 @@ Wood, Phil - updated project functionality to change status of tickets from pend
 
 Buckner, Michael - Practiced for project presentation and attempted to get S3 bucket to attach to EC2 instance.
 
+Tubig, Ervie - Practiced my presentation for project 1 and made sure everything was working and reviewed Angular concepts from last week to prepare for QC.
+
 
 **Day 3**
 
