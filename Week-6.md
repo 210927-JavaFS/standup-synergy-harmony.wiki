@@ -19,6 +19,8 @@ Buckner, Michael - Practiced for project presentation and attempted to get S3 bu
 
 **Day 3**
 
+Acosta, Alejandro - Studied notes on spring and angular. Got add reimbursement fixed. 
+
 Wood, Phil - studied the Angular notes 
 
 Buckner, Michael - Studied notes over Spring and Angular.
