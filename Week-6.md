@@ -17,6 +17,8 @@ Wood, Phil - updated project functionality to change status of tickets from pend
 
 **Day 3**
 
+Wood, Phil - studied the Angular notes 
+
 
 
 
