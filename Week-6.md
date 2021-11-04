@@ -14,12 +14,14 @@ Acosta, Alejandro - Worked on project and reviewed extra demos. Back end is now 
 
 Wood, Phil - updated project functionality to change status of tickets from pending to approve or deny. unfortunately, functionality is limited to selecting one ticket at a time. 
 
+Buckner, Michael - Practiced for project presentation and attempted to get S3 bucket to attach to EC2 instance.
+
 
 **Day 3**
 
 Wood, Phil - studied the Angular notes 
 
-
+Buckner, Michael - Studied notes over Spring and Angular.
 
 
 **Day 4**
