@@ -40,3 +40,11 @@ Tubig, Ervie - Reviewed this week's notes of Spring concepts and features.
 
 
 
+
+
+
+McCarty, Felton - project 2 ideas , reviewed spring notes particularly  bean lifecycle , need to see Angular demos tonight of previous days.
+
+
+
+
