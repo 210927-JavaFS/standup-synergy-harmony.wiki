@@ -32,7 +32,7 @@ Tubig, Ervie - Reviewed this week's notes of Spring concepts and features.
 
 **Day 4**
 
-
+Wood, Phil - reviewed the notes for Angular and Spring. Met with my group to select an API to work with. We chose Spotify but may switch to Genius API if we hit to many blockers
 
 
 **Day 5**
