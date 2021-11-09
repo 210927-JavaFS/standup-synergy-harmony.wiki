@@ -32,11 +32,14 @@ Tubig, Ervie - Reviewed this week's notes of Spring concepts and features.
 
 **Day 4**
 
+Acosta, Alejandro - Studied notes on Spring and angular. Met with group to decide on API and goals for project 2. 
+
 Wood, Phil - reviewed the notes for Angular and Spring. Met with my group to select an API to work with. We chose Spotify but may switch to Genius API if we hit too many blockers
 
 
 **Day 5**
 
+Acosta, Alejandro - Revised project1 and reviewed notes. 
 
 
 
