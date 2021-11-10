@@ -4,6 +4,7 @@ Wood, Phil - implemented getGenres() and getTopArtists() functionality on projec
 
 **Day 2**
 
+Wood, Phil - studied for one on ones. Modified project to display access token in url after redirect/callback instead of displaying the token in the console
 
 **Day 3**
 
