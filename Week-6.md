@@ -49,6 +49,7 @@ McCarty, Felton - project 2 ideas , reviewed spring notes particularly  bean lif
 
 Buckner, Michael - Worked on getting authentification token for spotify api and automating process. Able to you use postman to get authentication flow token and can get client credentials token through browser request.
 
+Wood, Phil - studied for QC. Worked with making calls to the Spotify API after getting access token using Postman
 
 
 
