@@ -41,12 +41,13 @@ Wood, Phil - reviewed the notes for Angular and Spring. Met with my group to sel
 
 Acosta, Alejandro - Revised project1 and reviewed notes. 
 
-
-
+Buckner, Michael - Studied notes over Spring and began working on ideas for project 1.
 
 
 
 McCarty, Felton - project 2 ideas , reviewed spring notes particularly  bean lifecycle , need to see Angular demos tonight of previous days.
+
+Buckner, Michael - Worked on getting authentification token for spotify api and automating process. Able to you use postman to get authentication flow token and can get client credentials token through browser request.
 
 
 
