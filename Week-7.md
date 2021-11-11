@@ -8,6 +8,7 @@ Wood, Phil - studied for one on ones. Modified project to display access token i
 
 **Day 3**
 
+Wood, Phil - pretty much completed html/css for friends-page. Connected a call to DB via a button on friends-page to ensure I can grab user ID from page so I can populate page w/users data
 
 **Day 4**
 
