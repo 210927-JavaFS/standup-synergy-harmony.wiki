@@ -18,6 +18,7 @@ Wood, Phil - pretty much completed html/css for friends-page. Connected a call t
 
 **Day 4**
 
+Wood, Phil - submitted portfolio. Worked with Michael on the project to get the user page to look nice w/my html/css and to be dynamic w/his js logic
 
 
 **Day 5**
