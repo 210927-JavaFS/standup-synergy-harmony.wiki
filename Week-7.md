@@ -27,9 +27,10 @@ Wood, Phil - pretty much completed html/css for friends-page. Connected a call t
 Acosta, Alejandro - submitted portfolio. Finished HTML for getting genres. Studied notes on microservices
 
 Wood, Phil - submitted portfolio. Worked with Michael on the project to get the user page to look nice w/my html/css and to be dynamic w/his js logic
+
 McCarty, Felton - struggling attaching registration component with basic display, used night to understand more about  submission and git hub branching. reviewed backend code from new added methods.
 
 **Day 5**
 
 Acosta, Alejandro - Finished front end for editing a users genre and registering a users top genres with a checkbox layout. Studied notes for assessments. 
-McCarty, Felton -  hard time understanding html in angular  of [ngmodel] binding to front end , group debugging and help for registration component. will use weenkend to  understand typescript and angular concepts. group made clear studying needed with much help on understanding token and session storage process
+McCarty, Felton -  hard time understanding html in angular  of [ngmodel] binding to front end , group debugging and help for registration component. will use weekend to  understand typescript and angular concepts. group helped identify clarity needed with understanding token and session storage process
