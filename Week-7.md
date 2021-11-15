@@ -18,7 +18,11 @@ Wood, Phil - pretty much completed html/css for friends-page. Connected a call t
 
 **Day 4**
 
+Acosta, Alejandro - submitted portfolio. Finished HTML for getting genres. Studied notes on microservices
+
 Wood, Phil - submitted portfolio. Worked with Michael on the project to get the user page to look nice w/my html/css and to be dynamic w/his js logic
 
 
 **Day 5**
+
+Acosta, Alejandro - Finished front end for editing a users genre and registering a users top genres with a checkbox layout. Studied notes for assessments. 
