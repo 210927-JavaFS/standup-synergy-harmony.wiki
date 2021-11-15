@@ -15,7 +15,7 @@ Wood, Phil - studied for one on ones. Modified project to display access token i
 
 Buckner, Michael - Updated home page to dynamically display values for users passed in to user constructors based on user interests and genres. Created login functionality for login page.
 
-McCarty, Felton - review notes videos of how to use angular with Spring Boot code review and debugging with group on registration 
+McCarty, Felton - review notes videos of how to use angular with Spring Boot.  code review and debugging with group on authorization
 **Day 3**
 
 Acosta, Alejandro - Worked on front end html for getting genres. Solved issues with front end not connecting correctly with my branch. Studied microservices notes. 
@@ -27,7 +27,7 @@ Wood, Phil - pretty much completed html/css for friends-page. Connected a call t
 Acosta, Alejandro - submitted portfolio. Finished HTML for getting genres. Studied notes on microservices
 
 Wood, Phil - submitted portfolio. Worked with Michael on the project to get the user page to look nice w/my html/css and to be dynamic w/his js logic
-
+McCarty, Felton - struggling attaching registration component with basic display, used night to understand more about  submission and git hub branching. reviewed backend code from new added methods.
 
 **Day 5**
 
