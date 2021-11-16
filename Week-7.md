@@ -7,6 +7,7 @@ Wood, Phil - implemented getGenres() and getTopArtists() functionality on projec
 Buckner, Michael - Created methods to get artists and songs from Spotify api through the search functionality and generate valid artist and song ids which can be displayed
 
 McCarty, Felton - Studied for QC. review notes.
+
 **Day 2**
 
 Acosta, Alejandro - Helped with backend programming. Made genre service and controller classes. Studied for one on ones. 
@@ -16,6 +17,7 @@ Wood, Phil - studied for one on ones. Modified project to display access token i
 Buckner, Michael - Updated home page to dynamically display values for users passed in to user constructors based on user interests and genres. Created login functionality for login page.
 
 McCarty, Felton - review notes videos of how to use angular with Spring Boot.  code review and debugging with group on authorization
+
 **Day 3**
 
 Acosta, Alejandro - Worked on front end html for getting genres. Solved issues with front end not connecting correctly with my branch. Studied microservices notes. 
