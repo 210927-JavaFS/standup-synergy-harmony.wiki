@@ -37,3 +37,5 @@ McCarty, Felton - struggling attaching registration component with basic display
 Acosta, Alejandro - Finished front end for editing a users genre and registering a users top genres with a checkbox layout. Studied notes for assessments. 
 
 McCarty, Felton -  hard time understanding html in angular  of [ngmodel] binding to front end , group debugging and help for registration component. will use weekend to  understand typescript and angular concepts. group helped identify clarity needed with understanding token and session storage process
+
+Wood, Phil - added match page and login page
