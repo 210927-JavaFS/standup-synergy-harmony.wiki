@@ -10,7 +10,7 @@ Tubig, Ervie - Added editing of profile picture and displaying of multiple top a
 
 Acosta, Alejandro - Made the logo and applied it. Changed some minor css and html components. Went over presentation. Helped a bit with debugging testing. 
 
-Tubig, Ervie - Implemented password encrpytion and final user service testing (making adjustments to the model or services as needed). Conducted overall cleanup of the structure of components and information being properly displayed as well as overall frontend/backend bug hunting/cleanup for presentation.
+Tubig, Ervie - Implemented password encryption and final user service testing (making adjustments to the model or services as needed). Conducted overall cleanup of the structure of components and information being properly displayed as well as overall frontend/backend bug hunting/cleanup for presentation.
 
 **Day 3**
 
