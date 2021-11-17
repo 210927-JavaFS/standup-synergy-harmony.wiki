@@ -36,14 +36,16 @@ Acosta, Alejandro - Studied notes on Spring and angular. Met with group to decid
 
 Wood, Phil - reviewed the notes for Angular and Spring. Met with my group to select an API to work with. We chose Spotify but may switch to Genius API if we hit too many blockers
 
+Tubig, Ervie - Reviewed Angular and Spring concepts learned for this week. Began exploring different APIs to work with for project 2 with team, created a brainstorming document for initial ideas.
+
+Buckner, Michael - Studied notes over Spring and began working on ideas for project 1.
+
 
 **Day 5**
 
 Acosta, Alejandro - Revised project1 and reviewed notes. 
 
-Buckner, Michael - Studied notes over Spring and began working on ideas for project 1.
-
-
+Tubig, Ervie - Created a design document for finalized project idea/features, drafted an ER diagram of all the models and a use-case diagram for flow between user stories.
 
 McCarty, Felton - project 2 ideas , reviewed spring notes particularly  bean lifecycle , need to see Angular demos tonight of previous days.
 
