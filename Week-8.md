@@ -6,6 +6,7 @@ Wood, Phil - Github main was unstable so I checked my branch to make sure regist
 
 **Day 2**
 
+Acosta, Alejandro - Made the logo and applied it. Changed some minor css and html components. Went over presentation. Helped a bit with debugging testing. 
 
 **Day 3**
 
