@@ -48,4 +48,4 @@ McCarty, Felton -  hard time understanding html in angular  of [ngmodel] binding
 
 Wood, Phil - added match page and login page
 
-Tubig, Ervie - Added in age into account model as well as filter/preference types within account model for more sophisticated potential matches also implemented conversion from byte array into a base 64 image string to be displayed on the front end.
+Tubig, Ervie - Added in age into account model as well as filter/preference types within account model for more sophisticated potential matches also implemented conversion from byte array into a base 64 image string to be displayed on the front end. Also implemented session persistence between router links to persist logged in user information phasing out the transferservice. 
