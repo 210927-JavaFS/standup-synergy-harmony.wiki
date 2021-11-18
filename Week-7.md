@@ -30,6 +30,8 @@ Wood, Phil - pretty much completed html/css for friends-page. Connected a call t
 
 Tubig, Ervie - Created discovery function returning list of users sharing the same genre as current user and made adjustments to artist to have their own mapping id to fulfill its one to many relationship with user accounts.
 
+Buckner, Michael - Worked on html/css for home page and friends page. 
+
 **Day 4**
 
 Acosta, Alejandro - submitted portfolio. Finished HTML for getting genres. Studied notes on microservices
